@@ -3,6 +3,8 @@
 A simple **Command-Line Calculator** built in **C**.  
 This project demonstrates the basics of **input/output, control flow, arithmetic, and error handling** using the C programming language.
 
+![License](https://img.shields.io/badge/License-MIT-green)
+
 ---
 
 ## 🚀 Features
